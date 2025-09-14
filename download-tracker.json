@@ -1,0 +1,550 @@
+{
+    "total_themes":  1074,
+    "downloaded":  0,
+    "failed":  100,
+    "start_time":  null,
+    "end_time":  null,
+    "sections":  {
+                     "section_1":  {
+                                       "range":  "1-200",
+                                       "downloaded":  0,
+                                       "failed":  0,
+                                       "status":  "pending"
+                                   },
+                     "section_2":  {
+                                       "range":  "201-400",
+                                       "downloaded":  0,
+                                       "failed":  0,
+                                       "status":  "pending"
+                                   },
+                     "section_3":  {
+                                       "range":  "401-600",
+                                       "downloaded":  0,
+                                       "failed":  0,
+                                       "status":  "pending"
+                                   },
+                     "section_4":  {
+                                       "range":  "601-800",
+                                       "downloaded":  0,
+                                       "failed":  0,
+                                       "status":  "pending"
+                                   },
+                     "section_5":  {
+                                       "range":  "801-1000",
+                                       "downloaded":  0,
+                                       "failed":  0,
+                                       "status":  "pending"
+                                   },
+                     "section_6":  {
+                                       "range":  "1001-1074",
+                                       "downloaded":  0,
+                                       "failed":  0,
+                                       "status":  "pending"
+                                   }
+                 },
+    "failed_downloads":  [
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-theme-simple-blog\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:17",
+                                 "theme":  "hugo-theme-simple-blog"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hermit-V2\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:17",
+                                 "theme":  "hermit-V2"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-myportfolio-theme\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:18",
+                                 "theme":  "hugo-myportfolio-theme"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027gokarna\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:18",
+                                 "theme":  "gokarna"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027amethyst\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:19",
+                                 "theme":  "amethyst"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027HugoTeX\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:20",
+                                 "theme":  "HugoTeX"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hackropole-hugo\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:20",
+                                 "theme":  "hackropole-hugo"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027simple-a\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:21",
+                                 "theme":  "simple-a"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-theme-diary\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:21",
+                                 "theme":  "hugo-theme-diary"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027Corporio\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:22",
+                                 "theme":  "Corporio"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027indigo\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:22",
+                                 "theme":  "indigo"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027moonwalk-hugo\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:23",
+                                 "theme":  "moonwalk-hugo"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027axile-hugo\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:23",
+                                 "theme":  "axile-hugo"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-theme-ghci\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:24",
+                                 "theme":  "hugo-theme-ghci"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027stargazer-layout\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:24",
+                                 "theme":  "stargazer-layout"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-theme-stack-v3\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:25",
+                                 "theme":  "hugo-theme-stack-v3"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-theme-yue\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:25",
+                                 "theme":  "hugo-theme-yue"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-theme-reimu\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:26",
+                                 "theme":  "hugo-theme-reimu"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-theme-void\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:27",
+                                 "theme":  "hugo-theme-void"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027simple-frame\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:27",
+                                 "theme":  "simple-frame"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hallo-hugo\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:28",
+                                 "theme":  "hallo-hugo"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027stip-hugo\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:28",
+                                 "theme":  "stip-hugo"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027tale-hugo\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:29",
+                                 "theme":  "tale-hugo"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027strange-case\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:29",
+                                 "theme":  "strange-case"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-theme-moments\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:30",
+                                 "theme":  "hugo-theme-moments"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027KeepIt\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:30",
+                                 "theme":  "KeepIt"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027devfest-theme-hugo\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:31",
+                                 "theme":  "devfest-theme-hugo"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027dario\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:31",
+                                 "theme":  "dario"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027DoIt\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:32",
+                                 "theme":  "DoIt"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027blox-tailwind\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:32",
+                                 "theme":  "blox-tailwind"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027theme-documentation\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:33",
+                                 "theme":  "theme-documentation"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-theme-luna\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:34",
+                                 "theme":  "hugo-theme-luna"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-theme-vec\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:34",
+                                 "theme":  "hugo-theme-vec"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-theme-sk1\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:35",
+                                 "theme":  "hugo-theme-sk1"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-theme-sk2\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:35",
+                                 "theme":  "hugo-theme-sk2"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-theme-sk3\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:36",
+                                 "theme":  "hugo-theme-sk3"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027sourgough-starter\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:36",
+                                 "theme":  "sourgough-starter"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027dark-theme-editor\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:37",
+                                 "theme":  "dark-theme-editor"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027split-landing\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:37",
+                                 "theme":  "split-landing"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027bilberry-hugo-theme-v4\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:38",
+                                 "theme":  "bilberry-hugo-theme-v4"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027heyo-hugo-theme\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:38",
+                                 "theme":  "heyo-hugo-theme"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027Ardeidae\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:39",
+                                 "theme":  "Ardeidae"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027etch\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:39",
+                                 "theme":  "etch"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027kaslaanka\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:40",
+                                 "theme":  "kaslaanka"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027forty\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:41",
+                                 "theme":  "forty"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-theme-nostyleplease\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:41",
+                                 "theme":  "hugo-theme-nostyleplease"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-theme-relearn\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:42",
+                                 "theme":  "hugo-theme-relearn"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027github-style\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:42",
+                                 "theme":  "github-style"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027simple-dark\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:43",
+                                 "theme":  "simple-dark"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027minimo\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:43",
+                                 "theme":  "minimo"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027tinyworks\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:44",
+                                 "theme":  "tinyworks"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027Blogpaper\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:44",
+                                 "theme":  "Blogpaper"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-refresh\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:45",
+                                 "theme":  "hugo-refresh"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-webslides\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:45",
+                                 "theme":  "hugo-webslides"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-theme-revealjs\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:46",
+                                 "theme":  "hugo-theme-revealjs"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027interstellar-hugo\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:46",
+                                 "theme":  "interstellar-hugo"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-minimalist-spa\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:47",
+                                 "theme":  "hugo-minimalist-spa"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027tailroad\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:47",
+                                 "theme":  "tailroad"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027somrat\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:48",
+                                 "theme":  "somrat"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027bridget\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:49",
+                                 "theme":  "bridget"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027portio-hugo\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:49",
+                                 "theme":  "portio-hugo"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027roxo-hugo\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:50",
+                                 "theme":  "roxo-hugo"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-fresh\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:50",
+                                 "theme":  "hugo-fresh"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-icon\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:51",
+                                 "theme":  "hugo-icon"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027black\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:51",
+                                 "theme":  "black"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-blog-jeffprod\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:52",
+                                 "theme":  "hugo-blog-jeffprod"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-theme-tony\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:52",
+                                 "theme":  "hugo-theme-tony"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-dusky-neon-potato\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:53",
+                                 "theme":  "hugo-dusky-neon-potato"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027Binario\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:54",
+                                 "theme":  "Binario"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027mainroad\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:54",
+                                 "theme":  "mainroad"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-tania\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:55",
+                                 "theme":  "hugo-tania"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027am-writing-hugo-theme\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:55",
+                                 "theme":  "am-writing-hugo-theme"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027vinyl-records-collection-theme\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:56",
+                                 "theme":  "vinyl-records-collection-theme"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-material-blog\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:56",
+                                 "theme":  "hugo-material-blog"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-theme-shell\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:57",
+                                 "theme":  "hugo-theme-shell"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-sugoi\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:57",
+                                 "theme":  "hugo-sugoi"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027engimo\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:58",
+                                 "theme":  "engimo"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-PaperMod\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:58",
+                                 "theme":  "hugo-PaperMod"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-index\u0027.",
+                                 "timestamp":  "2025-09-14 13:11:59",
+                                 "theme":  "hugo-index"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-faq-theme\u0027.",
+                                 "timestamp":  "2025-09-14 13:12:00",
+                                 "theme":  "hugo-faq-theme"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-identity-theme\u0027.",
+                                 "timestamp":  "2025-09-14 13:12:00",
+                                 "theme":  "hugo-identity-theme"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-orbit-theme\u0027.",
+                                 "timestamp":  "2025-09-14 13:12:01",
+                                 "theme":  "hugo-orbit-theme"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugrid\u0027.",
+                                 "timestamp":  "2025-09-14 13:12:01",
+                                 "theme":  "hugrid"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-theme-icarus-lite\u0027.",
+                                 "timestamp":  "2025-09-14 13:12:02",
+                                 "theme":  "hugo-theme-icarus-lite"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027graysx-hugo\u0027.",
+                                 "timestamp":  "2025-09-14 13:12:02",
+                                 "theme":  "graysx-hugo"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-theme-chicago7\u0027.",
+                                 "timestamp":  "2025-09-14 13:12:03",
+                                 "theme":  "hugo-theme-chicago7"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-theme-bootstrap4-blog\u0027.",
+                                 "timestamp":  "2025-09-14 13:12:03",
+                                 "theme":  "hugo-theme-bootstrap4-blog"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-book\u0027.",
+                                 "timestamp":  "2025-09-14 13:12:04",
+                                 "theme":  "hugo-book"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027soho\u0027.",
+                                 "timestamp":  "2025-09-14 13:12:05",
+                                 "theme":  "soho"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-theme-blueberry-detox\u0027.",
+                                 "timestamp":  "2025-09-14 13:12:05",
+                                 "theme":  "hugo-theme-blueberry-detox"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027huey\u0027.",
+                                 "timestamp":  "2025-09-14 13:12:06",
+                                 "theme":  "huey"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-arogya-theme\u0027.",
+                                 "timestamp":  "2025-09-14 13:12:06",
+                                 "theme":  "hugo-arogya-theme"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027jughead\u0027.",
+                                 "timestamp":  "2025-09-14 13:12:07",
+                                 "theme":  "jughead"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027arberia\u0027.",
+                                 "timestamp":  "2025-09-14 13:12:07",
+                                 "theme":  "arberia"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-stellar-theme\u0027.",
+                                 "timestamp":  "2025-09-14 13:12:08",
+                                 "theme":  "hugo-stellar-theme"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027hugo-nederburg-theme\u0027.",
+                                 "timestamp":  "2025-09-14 13:12:08",
+                                 "theme":  "hugo-nederburg-theme"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027blist-hugo-theme\u0027.",
+                                 "timestamp":  "2025-09-14 13:12:09",
+                                 "theme":  "blist-hugo-theme"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027digital-garden-hugo-theme\u0027.",
+                                 "timestamp":  "2025-09-14 13:12:09",
+                                 "theme":  "digital-garden-hugo-theme"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027showcase-hugo-theme\u0027.",
+                                 "timestamp":  "2025-09-14 13:12:10",
+                                 "theme":  "showcase-hugo-theme"
+                             },
+                             {
+                                 "error":  "A positional parameter cannot be found that accepts argument \u0027showfolio-hugo-theme\u0027.",
+                                 "timestamp":  "2025-09-14 13:12:11",
+                                 "theme":  "showfolio-hugo-theme"
+                             }
+                         ],
+    "completed_downloads":  [
+
+                            ]
+}
